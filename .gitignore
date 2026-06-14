@@ -1,0 +1,9 @@
+cat > .gitignore <<EOF
+cookies.json
+*.log
+__pycache__/
+*.pyc
+.env
+.vscode/
+.idea/
+EOF
